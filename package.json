@@ -1,0 +1,30 @@
+{
+  "name": "techshare",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server db.json --host 127.0.0.1 --port 3000",
+    "start": "json-server db.json --host 0.0.0.0"
+  },
+  "dependencies": {
+    "json-server": "1.0.0-beta.15",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "react-router-dom": "7.18.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "4.3.5",
+    "@vitejs/plugin-react": "4.7.0",
+    "tailwindcss": "4.3.5",
+    "vite": "6.4.6"
+  }
+}
